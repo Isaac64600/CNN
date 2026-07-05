@@ -1,0 +1,15 @@
+
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+Pillow>=10.0
+opencv-python>=4.8
+streamlit>=1.32
+mlflow>=2.10
+evidently>=0.4
+chromadb>=0.5
+sentence-transformers>=3.0

@@ -1,0 +1,4 @@
+# app-streamlit/requirements.txt
+# Convenience file if you deploy ONLY the Streamlit app (e.g. in its Docker image).
+# It should mirror the relevant parts of the root requirements.txt.
+-r ../requirements.txt

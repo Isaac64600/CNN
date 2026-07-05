@@ -1,0 +1,3 @@
+# requirements_tests.txt
+pytest>=8.0
+coverage>=7.5
