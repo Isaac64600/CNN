@@ -1,4 +1,4 @@
-# 🩺 Wound-AI — Plateforme intelligente d'analyse d'imagerie médicale des plaies
+# 🩺 Plateforme intelligente d'analyse d'imagerie médicale des plaies
 
 Assistant d'intelligence artificielle pour l'analyse de photos de plaies, développé avec
 **PyTorch**. Il **classe** une plaie, **refuse** les images hors-domaine avant de les
